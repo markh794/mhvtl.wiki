@@ -1,6 +1,6 @@
 Welcome to the mhvtl wiki!
 
-pushed 0.18-13 release for general consumption.
+After 5+ years of development finally released 1.0-0 for general consumption.
 
 primary homepage is http://sites.google.com/site/linuxvtl2/
 
