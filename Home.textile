@@ -17,6 +17,11 @@ This should validate the data has passed from the application across the SCSI pa
 
 Two checksum algorithms can be used - Reed-Solomon CRC and CRC32C (Castagnoli)
 
+2026-03-10:
+Last 1.7.x release **without** LTFS
+1.8 release brings LTFS support to mhVTL.
+A huge thanks to Quentin Loriaux for making LTFS happen and the ever so many code fixes/cleanups.
+
 Enjoy
 Mark
 
